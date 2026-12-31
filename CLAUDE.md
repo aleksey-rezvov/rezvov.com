@@ -8,6 +8,11 @@ Personal portfolio website for Alex Rezvov (CTO, Software Architect). Static sit
 
 **For detailed information, read [README.md](README.md) first.**
 
+**The website standard comes before a change of a page, an address, a search text, a link picture or the server block**:
+`../fep-internal/resources/engineering/website-standard.md`, what every site of ours meets, each point with its measure.
+`site-check rezvov.com` measures it here; a change MUST NOT add a `FAIL`. Manual:
+`../operative/tools/site-check/README.md`.
+
 ## Tech Stack
 
 - **Framework**: Next.js 16 (App Router, Static Site Generation)
